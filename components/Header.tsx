@@ -3,18 +3,20 @@ import Link from "next/link";
 
 function Header() {
   return (
-    <header className="w-[100wv] px-20 min-h-[80px] flex items-center justify-between">
+    <header className="w-full">
+      <div className="spadding pfont mx-auto  max-w-7xl  min-h-[80px] flex items-center justify-between">
         <nav>
-            <p className="font-link">Projects</p>
+          <p className="">Projects</p>
         </nav>
         <Link href="/">
-        <div className="">
-          <Image src="/logo.png" alt="Logo" width={120} height={100} />
-        </div>
+          <div className="">
+            <Image src="/logo.png" alt="Logo" width={120} height={20} />
+          </div>
         </Link>
         <nav>
-            <p className="font-link">Contact</p>
+          <p className="">Contact</p>
         </nav>
+      </div>
     </header>
   );
 }

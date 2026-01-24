@@ -14,7 +14,7 @@ export default function Button({ text, target }: ButtonProps) {
   return (
     <button
       onClick={handleClick}
-      className="inline-flex px-4 py-2 border border-black font-link text-sm"
+      className="bfont bpadding inline-flex  border text-black border-black"
     >
       {text}
     </button>

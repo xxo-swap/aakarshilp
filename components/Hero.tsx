@@ -2,32 +2,31 @@ import Image from "next/image";
 import Button from "./ui/Button";
 
 export default function Hero() {
-
-
   return (
-    <main className="h-[100vh] px-20 flex items-center justify-between">
-      <section className="flex items-center justify-between">
-        <div className="w-200 flex flex-col items-start justify-center gap-2">
-          <h1 className="text-5xl font-serif font-bold leading-tight">
+    <section className="w-full">
+      <div className=" spadding vpadding max-w-7xl flex flex-col lg:flex-row items-center lg:items-center justify-center lg:justify-between gap-4 sm:gap-6 mx-auto lg:gap-10">
+        <div className="flex flex-col gap-2 items-start">
+          <h1 className="pageheadingfont text-left ">
             Container Architecture.
             <br />
             Designed for Modern Living.
           </h1>
-          <p className="font-sans text-black text-md">
+          <p className="descriptionfont text-justify max-w-[50ch] lg:max-w-[30ch]">
             I’m Ritika, an architect with 3 years of experience designing
-            modular, climate-responsive <br /> container homes and commercial
-            spaces for Indian conditions.
+            modular, climate-responsive container homes and commercial spaces
+            for Indian conditions.
           </p>
-          <Button text="Explore Projects" target="#project"/>
+          <Button text="Explore Projects" target="#project" />
         </div>
         <div
           className="
-    relative group
-    w-[30vw] h-[60vh]
-    cursor-pointer
-    transition-transform duration-300
-    active:translate-x-2 active:translate-y-2
-  "
+              relative
+            group
+           w-full h-[240px] sm:h-[320px] lg:w-[40%] lg:h-[360px]
+           cursor-pointer
+         transition-transform duration-300
+         active:translate-x-2 active:translate-y-2
+      "
         >
           <Image
             src="/hero.jpg"
@@ -49,7 +48,7 @@ export default function Hero() {
     "
           />
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
   );
 }
