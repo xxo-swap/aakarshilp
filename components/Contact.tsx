@@ -4,7 +4,7 @@ import Input from "./ui/Input";
 function Contact() {
   return (
     <section className="w-full">
-      <div className="mx-auto spadding vpadding flex flex-col lg:flex-row justify-between">
+      <div className="mx-auto max-w-7xl spadding vpadding flex flex-col lg:flex-row justify-between">
         
         <div className="flex flex-col gap-1 items-start">
             <h2 className="pageheadingfont">Drop your Queries</h2>

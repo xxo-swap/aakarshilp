@@ -4,7 +4,7 @@ import Link from "next/link";
 function Footer() {
   return (
    <footer className="w-full">
-        <div className="spadding vpadding flex flex-col items-start  justify-between gap-10 w-full">
+        <div className="mx-auto max-w-7xl spadding vpadding flex flex-col items-start  justify-between gap-10 w-full">
         <div className="flex flex-col gap-4 justify-evenly h-full">
           <Image  src="/logo.png" alt="Logo" width={100} height={100} />
           <div className="pfont">
