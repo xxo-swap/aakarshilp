@@ -60,7 +60,7 @@ body {
   @apply pt-[8dvh] sm:pt-[10dvh] lg:pt-[20dvh];
   
 .sheadingfont {
-  @apply font-serif text-3xl sm:text-4xl lg:text-8xl text-center;
+  @apply font-serif text-3xl sm:text-4xl lg:text-5xl text-center;
 }
 
 .pageheadingfont {
