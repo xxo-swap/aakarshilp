@@ -6,7 +6,7 @@ function Header() {
     <header className="w-full">
       <div className="spadding pfont mx-auto  max-w-7xl  min-h-[80px] flex items-center justify-between">
         <nav>
-          <p className="">Projects</p>
+          <Link href="/projets"><p className="">Projects</p></Link>
         </nav>
         <Link href="/">
           <div className="">
@@ -14,7 +14,9 @@ function Header() {
           </div>
         </Link>
         <nav>
-          <p className="">Contact</p>
+          <Link href="/contact">
+            <p className="">Contact</p>
+          </Link>
         </nav>
       </div>
     </header>

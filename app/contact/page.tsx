@@ -1,5 +1,10 @@
+import Contact from "@/components/Contact";
+
+
 function ContactPage() {
-    return <div>Contact Page</div>;
+    return <>
+        <Contact/>
+    </>;
 }
 
 export default ContactPage;

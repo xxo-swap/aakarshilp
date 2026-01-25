@@ -2,21 +2,23 @@ import type { Metadata } from "next";
 import { Poiret_One, Cormorant_Infant, Montserrat } from "next/font/google";
 import "./globals.css";
 import LenisProvider from "@/components/providers/LenisProvider";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 const poiretOne = Poiret_One({
-  weight : "400",
+  weight: "400",
   variable: "--font-poiret-one",
   subsets: ["latin"],
 });
 
 const cormorantInfant = Cormorant_Infant({
-  weight : "400",
+  weight: "400",
   variable: "--font-cormorant-infant",
   subsets: ["latin"],
 });
 
 const montserrat = Montserrat({
-  weight : ["400", "700"],
+  weight: ["400", "700"],
   variable: "--font-montserrat",
   subsets: ["latin"],
 });
@@ -36,7 +38,11 @@ export default function RootLayout({
       <body
         className={`${poiretOne.variable} ${cormorantInfant.variable} ${montserrat.variable} antialiased`}
       >
-        <LenisProvider>{children}</LenisProvider>
+        <LenisProvider>
+          <Header />
+          {children}
+          <Footer />
+        </LenisProvider>
       </body>
     </html>
   );

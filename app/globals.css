@@ -34,11 +34,11 @@ body {
   }
 
   .pfont {
-    @apply font-link text-xs sm:text-sm lg:text-xl;
+    @apply font-link text-xs sm:text-sm lg:text-sm;
   }
 
   .descriptionfont {
-    @apply font-sans text-sm sm:text-lg lg:text-xl;
+    @apply font-sans text-sm sm:text-lg lg:text-lg;
   }
 
   .h3font {
@@ -50,21 +50,21 @@ body {
   }
 
   .bfont {
-    @apply font-link text-sm sm:text-base lg:text-lg ;
+    @apply font-link text-sm sm:text-base lg:text-sm ;
   }
   .bpadding {
-    @apply px-4 py-2 sm:px-8 sm:py-4 lg:px-10 lg:py-5;
+    @apply px-4 py-2 sm:px-8 sm:py-4 lg:px-2 lg:py-2;
   }
 
 .vpadding {
   @apply pt-[8dvh] sm:pt-[10dvh] lg:pt-[20dvh];
-}
-
+  
 .sheadingfont {
   @apply font-serif text-3xl sm:text-4xl lg:text-8xl text-center;
 }
 
 .pageheadingfont {
   @apply font-serif  font-bold leading-tight text-3xl sm:text-4xl lg:text-5xl;
+}
 }
 }
