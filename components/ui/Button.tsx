@@ -11,6 +11,7 @@ export default function Button({ text, target }: ButtonProps) {
     (window as Window & { lenis?: { scrollTo: (target: string) => void } }).lenis?.scrollTo(target);
   };
 
+
   return (
     <button
       onClick={handleClick}

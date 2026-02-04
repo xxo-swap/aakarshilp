@@ -5,8 +5,7 @@ function Contact() {
   return (
     <section className="w-full">
       <div className="mx-auto max-w-7xl spadding vpadding flex flex-col lg:flex-row justify-between">
-        
-        <div className="flex flex-col gap-1 items-start">
+        <div className="flex flex-col gap-1 items-start bg-primary py-4 px-2 text-white">
             <h2 className="pageheadingfont">Drop your Queries</h2>
             <p className="descriptionfont">Provide us with some details, we will get back as soon as possible</p>
             <form className="flex flex-col gap-2 w-full" action="" method="post">

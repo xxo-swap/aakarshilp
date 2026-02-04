@@ -40,7 +40,7 @@ export default function Hero() {
             className="
       absolute inset-0
       translate-x-2 translate-y-2
-      border border-black
+      border border-black bg-primary
       -z-10
       transition-all duration-300
       group-hover:bg-primary
